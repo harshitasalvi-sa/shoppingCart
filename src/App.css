@@ -1,0 +1,22 @@
+#root {
+  /* max-width: 1280px; */
+  margin: 0 ;
+  padding: 2rem;
+  text-align: center;
+}
+
+.layout{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: center;
+}
+
+#productList{
+  width: 100%;
+  flex: 3;
+}
+#cart{
+  flex: 1;
+  background-color: rgb(243, 209, 209);
+}
